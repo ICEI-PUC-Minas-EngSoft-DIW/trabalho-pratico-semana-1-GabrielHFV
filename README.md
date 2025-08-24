@@ -2,14 +2,16 @@
 
 ## Informações Gerais
 
-Nome:
-Matricula:
+Nome:Gabriel Henrique Fernandes Vieira
+Matricula:878933
 
 ## Tela de inspeção com navegador
+![alt text](image.png)
 
 `<Coloque aqui o print da tela de inspeção do seu navegador>`
 
 ## Tela de projeto no Replit
+![alt text](image-1.png)
 
 `<Coloque aqui o print da tela do projeto no Replit>`
 
